@@ -32,7 +32,7 @@
 
     <!-- Pas de mots français dans les noms -->
     <module name="RegexpSingleline">
-        <property name="format" value="(adresse|nom|prenom|compte|dateNaissance)"/>
+        <property name="format" value="(perdu|argent|portefeuille|taille|couleur)"/>
         <property name="message" value="Les noms de variables doivent être en anglais."/>
     </module>
 
